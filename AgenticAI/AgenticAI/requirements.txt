@@ -1,0 +1,4 @@
+REQ-1: The user shall be able to open the bank website by navigating to hdfc.co.bank.in in a web browser.
+REQ-2: The login page shall display a Login ID field, a Password field, and a Submit button.
+
+Generate one test case for REQ-1

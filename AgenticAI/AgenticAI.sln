@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIAgenticdotNet", "AIAgenticdotNet\AIAgenticdotNet.csproj", "{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgenticAI", "AgenticAI\AgenticAI.csproj", "{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9E2EDE10-F808-4B8D-80FC-9E0348698ADC}
+	EndGlobalSection
+EndGlobal

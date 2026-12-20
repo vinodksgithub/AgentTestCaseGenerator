@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AgenticAI": {
+      "commandName": "Project",
+      "commandLineArgs": "\"requirements.txt\""
+    }
+  }
+}

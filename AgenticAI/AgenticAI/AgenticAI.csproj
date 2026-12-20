@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Agents.AI.OpenAI" Version="1.29.0" />
+		<PackageReference Include="System.Diagnostics.DiagnosticSource" Version="11.0.0" />
+		<!-- Reading .docx and .pdf requirement documents -->
+		<PackageReference Include="DocumentFormat.OpenXml" Version="3.3.0" />
+		<PackageReference Include="PdfPig" Version="0.1.10" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="output\" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="requirements.txt">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+</Project>

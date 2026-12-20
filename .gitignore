@@ -1,0 +1,70 @@
+# ---------------------------------------------
+# Build output
+# ---------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+publish/
+
+# ---------------------------------------------
+# Visual Studio / VS Code / Rider
+# ---------------------------------------------
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+launchSettings.json.user
+
+# ---------------------------------------------
+# NuGet
+# ---------------------------------------------
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+.nuget/
+
+# ---------------------------------------------
+# Secrets: never commit API keys
+# ---------------------------------------------
+.env
+.env.*
+*.env
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# ---------------------------------------------
+# Generated test scenario output
+# ---------------------------------------------
+output/
+*-test-scenarios.md
+*-test-scenarios.csv
+
+# ---------------------------------------------
+# OS files
+# ---------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------
+# Test results / coverage
+# ---------------------------------------------
+TestResults/
+*.trx
+coverage/
+*.coverage
+*.coveragexml
