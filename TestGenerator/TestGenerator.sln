@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.13.12514.329
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIAgenticdotNet", "AIAgenticdotNet\AIAgenticdotNet.csproj", "{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenAiAgent", "OpenAiAgent\OpenAiAgent.csproj", "{6C29DA4E-8B68-4EEC-B7E1-C689B4CF60C9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgenticAI", "AgenticAI\AgenticAI.csproj", "{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestGenerator", "TestGenerator\TestGenerator.csproj", "{A928B3AB-9CE5-4682-A0BF-757B0D6693C7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

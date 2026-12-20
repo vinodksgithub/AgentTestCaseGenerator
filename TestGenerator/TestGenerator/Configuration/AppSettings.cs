@@ -8,10 +8,8 @@ public sealed record AppSettings(string ApiKey, string Model, string InputPath, 
 {
     public static AppSettings Load(string[] args)
     {
-        string apiKey="";//= Environment.GetEnvironmentVariable("OPENAI_API_KEY")
-           // ?? throw new InvalidOperationException("Environment variable OPENAI_API_KEY is not set.");
-
-        apiKey = "";
+        string apiKey= Environment.GetEnvironmentVariable("OPENAI_API_KEY")
+           ?? throw new InvalidOperationException("Environment variable OPENAI_API_KEY is not set.");
 
         string model = Environment.GetEnvironmentVariable("OPENAI_MODEL") ?? "gpt-6-luna";
 
